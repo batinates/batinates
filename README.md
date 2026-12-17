@@ -7,7 +7,7 @@
   `Super Intelligence`, `Cyber Security`,
 
 - 🌐 Software Company: [Flow Yazılım](https://flowyazilim.com)
-- 🌐 Advertising Agency: [Flow Reklam](https://flowreklam.com.tr)
+- 🌐 Advertising Agency: [Vintaj Reklam](https://vintajreklam.com.tr)
 
 ---
 
